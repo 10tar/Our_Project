@@ -1,0 +1,12 @@
+C:\Users\TUF\source\project\new\project\bin\Debug\project.exe.config
+C:\Users\TUF\source\project\new\project\bin\Debug\project.exe
+C:\Users\TUF\source\project\new\project\bin\Debug\project.pdb
+C:\Users\TUF\source\project\new\project\obj\Debug\project.csproj.AssemblyReference.cache
+C:\Users\TUF\source\project\new\project\obj\Debug\project.csproj.SuggestedBindingRedirects.cache
+C:\Users\TUF\source\project\new\project\obj\Debug\project.welcome.resources
+C:\Users\TUF\source\project\new\project\obj\Debug\project.Properties.Resources.resources
+C:\Users\TUF\source\project\new\project\obj\Debug\project.csproj.GenerateResource.cache
+C:\Users\TUF\source\project\new\project\obj\Debug\project.csproj.CoreCompileInputs.cache
+C:\Users\TUF\source\project\new\project\obj\Debug\project.exe
+C:\Users\TUF\source\project\new\project\obj\Debug\project.pdb
+C:\Users\TUF\source\project\new\project\obj\Debug\project.Children.resources
